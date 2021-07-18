@@ -15,7 +15,7 @@ Update contacts in the address book.
 Delete contacts from the address book.
 Print address book.
 Print unique contacts across the address books.
-Once the application is deployed and stared, API information is accessible through http://localhost:8080/swagger-ui.html#/. This URL will also provide information about requests and responses for each exposed operation. Users can try any of the processes using the said URL of the swagger.
+Once the application is deployed and started, API information is accessible through http://localhost:8080/swagger-ui.html#/. This URL will also provide information about requests and responses for each exposed operation. Users can try any of the processes using the said URL of the swagger.
 
 Following are the steps to create data through Postman or any other tool. It is a prerequisite for testing other operations:
 
@@ -33,7 +33,8 @@ Context: /Contact/updateContacts
 
 Or
 
-It can be tested by running the @SpringBootTest class com.reece.addressbook.AddressBookApplicationTests. This class will create data before running the test cases.
+
+The Service can be tested by running the @SpringBootTest class com.reece.addressbook.AddressBookApplicationTests. This class will create data before running the test cases.
 
 Response for all the services is consistent. Address Book Contact Entities are wrapped under the Response object. It also provided attributes such as errorNo, errorMessage, successMessage, etc. The segment below will provide insight into the response returned by each exposed operation.
 
@@ -98,7 +99,7 @@ Response Sample - When data is there in the system
 
 { "errorNo":0, "errorMessage":"", "successMessage":"CustomerContactBooks is Deleted", "addressBook":[ { "id":96, "addressBookName":"EmployeeContactBooks", "addressBookDesc":"Holds contact information of Employees" } ], "contact":null }
 
-Response Sample - When user tried to delete address book which does not exist
+Response Sample - When the user tried to delete an address book which does not exist
 
 { "errorNo":1, "errorMessage":"Address Book with 200 does no exist", "successMessage":"", "addressBook":null, "contact":null }
 
@@ -126,7 +127,7 @@ Response Sample - When Address Book exists
 
 { "errorNo":0, "errorMessage":"", "successMessage":"", "addressBook":[ { "id":64, "addressBookName":"EmployeeContactBooks", "addressBookDesc":"Holds contact information of Employees" } ], "contact":null }
 
-Response Sample - When Address Book does not exists
+Response Sample - When Address Book does not exists.
 
 { "errorNo":1, "errorMessage":"Address Book with id 100 does no exist", "successMessage":"", "addressBook":null, "contact":null }
 
@@ -176,7 +177,7 @@ Request Sample
 
 **getAllContacts**
 
-The operation will return information about the contacts from all the Address Books, such as Address Book Id, Contact Name, and Phone Numbers..
+The operation will return information about the contacts from all the Address Books, such as Address Book Id, Contact Name, and Phone Numbers.
 
 Context : /Contact/getAllContacts
 
@@ -200,7 +201,7 @@ Response Sample - When data is there in the system
 
 { "errorNo":0, "errorMessage":"", "successMessage":"CustomerContactBooks is Deleted", "addressBook":[ { "id":96, "addressBookName":"EmployeeContactBooks", "addressBookDesc":"Holds contact information of Employees" } ], "contact":null }
 
-Response Sample - When the user tried to delete address book which does not exist
+Response Sample - When the user tried to delete an address book which does not exist
 
 { "errorNo":1, "errorMessage":"Address Book with 200 does no exist", "successMessage":"", "addressBook":null, "contact":null }
 
@@ -216,7 +217,7 @@ Response Sample - When Contact Id exists
 
 { "errorNo":0, "errorMessage":"", "successMessage":"", "addressBook":null, "contact":[ { "id":17, "contactName":"John Dere", "phone":{ "id":18, "phoneNumber":[ "0424681722", "0423681722" ], "contact":null }, "addressBookId":15 } ] }
 
-Response Sample - When Contact Id does not exists
+Response Sample - When Contact Id does not exist
 
 { "errorNo":1, "errorMessage":"Contact with id 500 does no exist", "successMessage":"", "addressBook":null, "contact":null }
 
