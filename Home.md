@@ -35,6 +35,9 @@ Or
 
 It can be tested by running the @SpringBootTest class com.reece.addressbook.AddressBookApplicationTests. This class will create data before running the test cases.
 
+Response for all the services is consistent. Address Book Contact Entities are wrapped under the Response object. It also provided attributes such as errorNo, errorMessage, successMessage, etc. The segment below will provide insight into the response returned by each exposed operation.
+
+
 ### **Operations Exposed**
 
 Below is the list of operations exposed to maintain an Address Book. Each operation information also provides insight regarding sample requests and responses.
